@@ -8,7 +8,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
 app = FastAPI(title="Agent Evaluation Dashboard API")
-
+   
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:3000"],
