@@ -1,4 +1,4 @@
-# Agent Evaluation Dashboard
+# Agent Evaluation Dashboard  
 
 A full-stack dashboard for tracking how LLM agents perform: accuracy, latency, cost, and schema compliance across models and evaluation runs. It has a real login system and a FastAPI backend. I built it as a portfolio project to practice authentication and connecting a Next.js frontend to a Python API.
 
