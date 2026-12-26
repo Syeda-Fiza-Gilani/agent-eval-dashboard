@@ -52,7 +52,7 @@ def get_current_user(authorization: str = Header(None)) -> dict:
 class LoginRequest(BaseModel):
     username: str
     password: str
-
+    
 
 @app.post("/api/auth/login")
 def login(payload: LoginRequest):
