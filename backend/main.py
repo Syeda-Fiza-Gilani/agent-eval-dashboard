@@ -53,7 +53,7 @@ class LoginRequest(BaseModel):
     username: str
     password: str
     
-
+   
 @app.post("/api/auth/login")
 def login(payload: LoginRequest):
     user = MOCK_USERS.get(payload.username)
