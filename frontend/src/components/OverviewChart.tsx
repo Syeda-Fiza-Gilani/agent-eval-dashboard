@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import {
   ResponsiveContainer,
   AreaChart,
-  Area,
+  Area,   
   XAxis,
   Tooltip,
   CartesianGrid,
