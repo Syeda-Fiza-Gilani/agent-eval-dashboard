@@ -10,7 +10,7 @@ export default function EvalsView() {
 
   useEffect(() => {
     getEvalRuns().then(setRuns).catch(console.error);
-  }, []);
+  }, []);    
 
   const visible = filter === "all" ? runs : runs.filter((r) => r.status === filter);
   const passCount = runs.filter((r) => r.status === "success").length;
